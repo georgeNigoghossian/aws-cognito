@@ -1,0 +1,5 @@
+authlib
+werkzeug
+flask
+requests
+python-dotenv
